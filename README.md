@@ -26,7 +26,7 @@
 
 
 ### 👨‍💻 Atualmente estudando
-- **Linguagens:** PHP, Python  
+- **Linguagens:** PHP, Python, C++
 - **Frameworks:** Laravel, Tailwind CSS  
 - **Inteligência Artificial:** Agentes de IA, LLM
 
